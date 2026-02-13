@@ -143,7 +143,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 - **Langchain**: For the excellent LLM framework
 - **Ollama**: For making it easy to run LLMs locally
-- **Meta**: For the Llama3 model
 - **Streamlit**: For the simple web framework
 
 ---
